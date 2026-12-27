@@ -354,7 +354,7 @@ func isBaseName(name string) bool {
 // this reason (go-fork src/syscall/dll_windows.go). x/sys never got the memo,
 // so on Win9x *every* non-kernel32 DLL load through x/sys failed and the first
 // LazyProc.Addr() panicked "winapi error #120" -- measured on our Win98 SE
-// guest 2026-12-06: T26 had recorded ws2_32!setsockopt as present, yet
+// guest: T26 had recorded ws2_32!setsockopt as present, yet
 // windows.SetsockoptInt could not resolve it.
 //
 // The fallback keys off that specific errno rather than the OS version, so NT
