@@ -1,17 +1,1 @@
-# sys
-
-[![Go Reference](https://pkg.go.dev/badge/golang.org/x/sys.svg)](https://pkg.go.dev/golang.org/x/sys)
-
-This repository holds supplemental Go packages for low-level interactions with
-the operating system.
-
-## Report Issues / Send Patches
-
-This repository uses Gerrit for code changes. To learn how to submit changes to
-this repository, see https://go.dev/doc/contribute.
-
-The git repository is https://go.googlesource.com/sys.
-
-The main issue tracker for the sys repository is located at
-https://go.dev/issues. Prefix your issue with "x/sys:" in the
-subject line, so it is easy to find.
+This is the golang.org/x/sys fork used by [TS98](https://github.com/thomsirveaux01/ts98), a Tailscale client for Windows 98 SE/ME/2000/XP. It carries only the minimal platform patches needed to build and run TS98 on legacy Windows; everything else is upstream, unchanged. For the main project, issues, and releases, see the [TS98 repository](https://github.com/thomsirveaux01/ts98). This fork's pin, exact delta from upstream, and rebase procedure are documented in [WIN9X.md](WIN9X.md) in this repository.
